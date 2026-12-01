@@ -36,6 +36,12 @@
         "ticket_url": "https://www.kinoart.cz/en/movies/the-little-mermaid-1976-1976/2026/12/12/1630/tickets"
     },
     {
+        "title_orig": "La bola negra",
+        "title_en": "La bola negra",
+        "date_string": "Wednesday\n\t\t\tDecember 30\n\t\t\t8:00 Pm\n\t\t\t\t\t\t\t· Main Screening Hall, Cihlářská 19",
+        "ticket_url": "https://www.kinoart.cz/en/movies/la-bola-negra-2026/2026/12/30/2000/tickets"
+    },
+    {
         "title_orig": "Chungking Express",
         "title_en": "Chungking Express",
         "date_string": "Wednesday\n\t\t\tJanuary 6 2027\n\t\t\t6:00 Pm\n\t\t\t\t\t\t\t· Main Screening Hall, Cihlářská 19",
