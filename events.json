@@ -1,11 +1,5 @@
 [
     {
-        "title_orig": "Up Again",
-        "title_en": "Up Again",
-        "date_string": "Wednesday\n\t\t\tDecember 9\n\t\t\t3:15 Pm\n\t\t\t\t\t\t\t· Small Screening Hall, Cihlářská 19",
-        "ticket_url": "https://www.kinoart.cz/en/movies/up-again-2026/2026/12/09/1515/tickets"
-    },
-    {
         "title_orig": "Gregorius, the Chosen One",
         "title_en": "Gregorius, the Chosen One",
         "date_string": "Friday\n\t\t\tDecember 11\n\t\t\t8:15 Pm\n\t\t\t\t\t\t\t· Small Screening Hall, Cihlářská 19",
@@ -16,6 +10,30 @@
         "title_en": "The Little Mermaid (1976)",
         "date_string": "Saturday\n\t\t\tDecember 12\n\t\t\t4:30 Pm\n\t\t\t\t\t\t\t· Main Screening Hall, Cihlářská 19",
         "ticket_url": "https://www.kinoart.cz/en/movies/the-little-mermaid-1976-1976/2026/12/12/1630/tickets"
+    },
+    {
+        "title_orig": "Gregorius, the Chosen One",
+        "title_en": "Gregorius, the Chosen One",
+        "date_string": "Thursday\n\t\t\tDecember 17\n\t\t\t6:04 Pm\n\t\t\t\t\t\t\t· Kino Cit, Radnická 4",
+        "ticket_url": "https://www.kinoart.cz/en/movies/gregorius-the-chosen-one-2026/2026/12/17/1804/tickets"
+    },
+    {
+        "title_orig": "Gregorius, the Chosen One",
+        "title_en": "Gregorius, the Chosen One",
+        "date_string": "Friday\n\t\t\tDecember 18\n\t\t\t3:15 Pm\n\t\t\t\t\t\t\t· Small Screening Hall, Cihlářská 19",
+        "ticket_url": "https://www.kinoart.cz/en/movies/gregorius-the-chosen-one-2026/2026/12/18/1515/tickets"
+    },
+    {
+        "title_orig": "Wirbel",
+        "title_en": "Wirbel",
+        "date_string": "Sunday\n\t\t\tDecember 20\n\t\t\t8:34 Pm\n\t\t\t\t\t\t\t· Kino Cit, Radnická 4",
+        "ticket_url": "https://www.kinoart.cz/en/movies/wirbel-2026/2026/12/20/2034/tickets"
+    },
+    {
+        "title_orig": "Christmas with Elisabeth",
+        "title_en": "Christmas with Elisabeth",
+        "date_string": "Monday\n\t\t\tDecember 21\n\t\t\t5:45 Pm\n\t\t\t\t\t\t\t· Small Screening Hall, Cihlářská 19",
+        "ticket_url": "https://www.kinoart.cz/en/movies/christmas-with-elisabeth-1968/2026/12/21/1745/tickets"
     },
     {
         "title_orig": "La bola negra",
