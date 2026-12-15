@@ -24,6 +24,12 @@
         "ticket_url": "https://www.kinoart.cz/en/movies/christmas-with-elisabeth-1968/2026/12/21/1745/tickets"
     },
     {
+        "title_orig": "Gregorius, the Chosen One",
+        "title_en": "Gregorius, the Chosen One",
+        "date_string": "Tuesday\n\t\t\tDecember 22\n\t\t\t5:45 Pm\n\t\t\t\t\t\t\t· Small Screening Hall, Cihlářská 19",
+        "ticket_url": "https://www.kinoart.cz/en/movies/gregorius-the-chosen-one-2026/2026/12/22/1745/tickets"
+    },
+    {
         "title_orig": "La bola negra",
         "title_en": "La bola negra",
         "date_string": "Wednesday\n\t\t\tDecember 30\n\t\t\t8:00 Pm\n\t\t\t\t\t\t\t· Main Screening Hall, Cihlářská 19",
@@ -54,16 +60,70 @@
         "ticket_url": "https://www.kinoart.cz/en/movies/a-better-tomorrow-1986/2027/01/12/2030/tickets"
     },
     {
+        "title_orig": "Woman Unknown",
+        "title_en": "Woman Unknown",
+        "date_string": "Wednesday\n\t\t\tJanuary 13 2027\n\t\t\t8:30 Pm\n\t\t\t\t\t\t\t· Main Screening Hall, Cihlářská 19",
+        "ticket_url": "https://www.kinoart.cz/en/movies/woman-unknown-2027/2027/01/13/2030/tickets"
+    },
+    {
+        "title_orig": "Brace Your Heart",
+        "title_en": "Brace Your Heart",
+        "date_string": "Thursday\n\t\t\tJanuary 14 2027\n\t\t\t6:00 Pm\n\t\t\t\t\t\t\t· Main Screening Hall, Cihlářská 19",
+        "ticket_url": "https://www.kinoart.cz/en/movies/brace-your-heart-2026/2027/01/14/1800/tickets"
+    },
+    {
+        "title_orig": "Árru",
+        "title_en": "Arru",
+        "date_string": "Friday\n\t\t\tJanuary 15 2027\n\t\t\t5:45 Pm\n\t\t\t\t\t\t\t· Small Screening Hall, Cihlářská 19",
+        "ticket_url": "https://www.kinoart.cz/en/movies/arru-2026/2027/01/15/1745/tickets"
+    },
+    {
         "title_orig": "Montages of a Modern Motherhood",
         "title_en": "Montages of a Modern Motherhood",
         "date_string": "Friday\n\t\t\tJanuary 15 2027\n\t\t\t8:30 Pm\n\t\t\t\t\t\t\t· Main Screening Hall, Cihlářská 19",
         "ticket_url": "https://www.kinoart.cz/en/movies/montages-of-a-modern-motherhood-2024/2027/01/15/2030/tickets"
     },
     {
+        "title_orig": "Frost Without Snow and Ice",
+        "title_en": "Frost Without Snow and Ice",
+        "date_string": "Saturday\n\t\t\tJanuary 16 2027\n\t\t\t3:30 Pm\n\t\t\t\t\t\t\t· Main Screening Hall, Cihlářská 19",
+        "ticket_url": "https://www.kinoart.cz/en/movies/frost-without-snow-and-ice-2026/2027/01/16/1530/tickets"
+    },
+    {
+        "title_orig": "My First Love",
+        "title_en": "My First Love",
+        "date_string": "Saturday\n\t\t\tJanuary 16 2027\n\t\t\t5:45 Pm\n\t\t\t\t\t\t\t· Small Screening Hall, Cihlářská 19",
+        "ticket_url": "https://www.kinoart.cz/en/movies/my-first-love-2025/2027/01/16/1745/tickets"
+    },
+    {
+        "title_orig": "Hippo Love",
+        "title_en": "Hippo Love",
+        "date_string": "Sunday\n\t\t\tJanuary 17 2027\n\t\t\t8:15 Pm\n\t\t\t\t\t\t\t· Small Screening Hall, Cihlářská 19",
+        "ticket_url": "https://www.kinoart.cz/en/movies/hippo-love-2026/2027/01/17/2015/tickets"
+    },
+    {
+        "title_orig": "Kampen om Grønland",
+        "title_en": "Kampen om Grønland",
+        "date_string": "Monday\n\t\t\tJanuary 18 2027\n\t\t\t8:15 Pm\n\t\t\t\t\t\t\t· Small Screening Hall, Cihlářská 19",
+        "ticket_url": "https://www.kinoart.cz/en/movies/kampen-om-gronland-2020/2027/01/18/2015/tickets"
+    },
+    {
+        "title_orig": "Christiania",
+        "title_en": "Christiania",
+        "date_string": "Tuesday\n\t\t\tJanuary 19 2027\n\t\t\t6:00 Pm\n\t\t\t\t\t\t\t· Main Screening Hall, Cihlářská 19",
+        "ticket_url": "https://www.kinoart.cz/en/movies/christiania-2026/2027/01/19/1800/tickets"
+    },
+    {
         "title_orig": "Fallen Angels",
         "title_en": "Fallen Angels",
         "date_string": "Wednesday\n\t\t\tJanuary 20 2027\n\t\t\t6:30 Pm\n\t\t\t\t\t\t\t· Main Screening Hall, Cihlářská 19",
         "ticket_url": "https://www.kinoart.cz/en/movies/fallen-angels-1995/2027/01/20/1830/tickets"
+    },
+    {
+        "title_orig": "Skinny Love",
+        "title_en": "Skinny Love",
+        "date_string": "Wednesday\n\t\t\tJanuary 20 2027\n\t\t\t8:15 Pm\n\t\t\t\t\t\t\t· Small Screening Hall, Cihlářská 19",
+        "ticket_url": "https://www.kinoart.cz/en/movies/skinny-love-2024/2027/01/20/2015/tickets"
     },
     {
         "title_orig": "Train to Busan",
