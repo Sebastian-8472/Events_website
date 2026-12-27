@@ -2,7 +2,7 @@ import requests
 from bs4 import BeautifulSoup
 import json
 import re
-from transformers import pipeline
+from transformers import MarianMTModel, MarianTokenizer, pipeline
 
 class KinoArtManager:
     def __init__(self, url="https://www.kinoart.cz/en/cycles/expat-friendly"):
@@ -22,11 +22,10 @@ class KinoArtManager:
 
         print("Initializing Translation Engine (Czech to English)...")
         # Helsinki-NLP/opus-mt-cs-en: Specifically for Czech to English
-        self.translator = pipeline(
-            "translation", 
-            model="Helsinki-NLP/opus-mt-cs-en", 
-            device=-1
-        )
+        model_name = "Helsinki-NLP/opus-mt-cs-en"
+        tokenizer = MarianTokenizer.from_pretrained(model_name)
+        model = MarianMTModel.from_pretrained(model_name, use_safetensors=True)
+        self.translator = pipeline("translation", model=model, tokenizer=tokenizer)
 
     def translate_date(self, date_raw):
         """Converts Czech date words to English equivalents."""
