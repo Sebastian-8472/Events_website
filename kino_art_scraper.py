@@ -2,7 +2,12 @@ import requests
 from bs4 import BeautifulSoup
 import json
 import re
-from transformers import pipeline
+from transformers import MarianMTModel, MarianTokenizer, pipeline
+
+model_name = "Helsinki-NLP/opus-mt-cs-en"
+tokenizer = MarianTokenizer.from_pretrained(model_name)
+model = MarianMTModel.from_pretrained(model_name, use_safetensors=True)
+self.translator = pipeline("translation", model=model, tokenizer=tokenizer)
 
 class KinoArtManager:
     def __init__(self, url="https://www.kinoart.cz/en/cycles/expat-friendly"):
