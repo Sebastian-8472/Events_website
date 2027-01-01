@@ -24,7 +24,7 @@ class KinoArtManager:
         # Helsinki-NLP/opus-mt-cs-en: Specifically for Czech to English
         model_name = "Helsinki-NLP/opus-mt-cs-en"
         tokenizer = MarianTokenizer.from_pretrained(model_name)
-        model = MarianMTModel.from_pretrained(model_name, use_safetensors=True)
+        model = MarianMTModel.from_pretrained(model_name, use_safetensors=False)
         self.translator = pipeline("translation", model=model, tokenizer=tokenizer)
 
     def translate_date(self, date_raw):
