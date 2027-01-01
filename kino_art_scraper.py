@@ -79,8 +79,7 @@ class KinoArtManager:
                 })
             except Exception:
                 continue
-        if not manager.scrape_events():
-            raise SystemExit("No events scraped, keeping the previous files.")
+
         return self.events
 
     def translate_events(self):
@@ -144,7 +143,8 @@ class KinoArtManager:
 if __name__ == "__main__":
     manager = KinoArtManager()
     manager.scrape_events()
-
+    if not manager.scrape_events():
+        raise SystemExit("No events scraped, keeping the previous files.")
     manager.translate_events()
     manager.save_to_json("events.json") # Generates the JSON
     manager.generate_html("index.html") # Generates the HTML
