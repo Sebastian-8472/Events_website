@@ -3,6 +3,8 @@ from bs4 import BeautifulSoup
 import json
 import re
 from transformers import MarianMTModel, MarianTokenizer, pipeline
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 class KinoArtManager:
     def __init__(self, url="https://www.kinoart.cz/en/cycles/expat-friendly"):
@@ -42,7 +44,10 @@ class KinoArtManager:
         print(f"Scraping {self.url}...")
         headers = {'User-Agent': 'Mozilla/5.0'}
         try:
-            response = requests.get(self.url, headers=headers, timeout=15)
+            session = requests.Session()
+            retry = Retry(total=4, backoff_factor=5, status_forcelist=[429, 500, 502, 503, 504])
+            session.mount("https://", HTTPAdapter(max_retries=retry))
+            response = session.get(self.url, headers=headers, timeout=30)
             response.raise_for_status()
             soup = BeautifulSoup(response.text, 'html.parser')
         except Exception as e:
