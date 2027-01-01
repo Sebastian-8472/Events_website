@@ -34,11 +34,11 @@ class KinoArtManager:
         self.translator = pipeline("translation", model=model, tokenizer=tokenizer)
 
     def translate_date(self, date_raw):
-        """Converts Czech date words to English equivalents."""
-        d = date_raw.lower()
-        for cz, en in self.date_translation.items():
-            d = d.replace(cz, en)
-        return d.title()
+            """Converts Czech date words to English equivalents and cleans whitespace."""
+            d = re.sub(r'\s+', ' ', date_raw).strip().lower()
+            for cz, en in self.date_translation.items():
+                d = d.replace(cz, en)
+            return d.title()
 
     def scrape_events(self):
         print(f"Scraping {self.url}...")
@@ -125,7 +125,7 @@ class KinoArtManager:
         """
         items_html = ""
         for e in self.events:
-            items_html += """
+            items_html += f"""
             <a href="{e['ticket_url']}" class="event-card" target="_blank">
                 <div class="date-column">{e['date_string']}</div>
                 <div class="info">
@@ -142,7 +142,6 @@ class KinoArtManager:
 
 if __name__ == "__main__":
     manager = KinoArtManager()
-    manager.scrape_events()
     if not manager.scrape_events():
         raise SystemExit("No events scraped, keeping the previous files.")
     manager.translate_events()
