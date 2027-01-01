@@ -24,7 +24,11 @@ class KinoArtManager:
         # Helsinki-NLP/opus-mt-cs-en: Specifically for Czech to English
         model_name = "Helsinki-NLP/opus-mt-cs-en"
         tokenizer = MarianTokenizer.from_pretrained(model_name)
-        model = MarianMTModel.from_pretrained(model_name, use_safetensors=True)
+        model = MarianMTModel.from_pretrained(
+            model_name,
+            revision="8e6900031545fd8e7f80f5000da8a282bc93044a",  # commit that has model.safetensors
+            use_safetensors=True,
+        )
         self.translator = pipeline("translation", model=model, tokenizer=tokenizer)
 
     def translate_date(self, date_raw):
@@ -70,6 +74,8 @@ class KinoArtManager:
                 })
             except Exception:
                 continue
+        if not manager.scrape_events():
+            raise SystemExit("No events scraped, keeping the previous files.")
         return self.events
 
     def translate_events(self):
@@ -87,8 +93,7 @@ class KinoArtManager:
 
     def generate_html(self, output_filename="index.html"):
         """Generates the English index.html."""
-        html_template = """
-        <!DOCTYPE html>
+        html_template = """       <!DOCTYPE html>
         <html lang="en">
         <head>
             <meta charset="UTF-8">
@@ -116,7 +121,7 @@ class KinoArtManager:
         """
         items_html = ""
         for e in self.events:
-            items_html += f"""
+            items_html += """
             <a href="{e['ticket_url']}" class="event-card" target="_blank">
                 <div class="date-column">{e['date_string']}</div>
                 <div class="info">
@@ -134,6 +139,7 @@ class KinoArtManager:
 if __name__ == "__main__":
     manager = KinoArtManager()
     manager.scrape_events()
+
     manager.translate_events()
     manager.save_to_json("events.json") # Generates the JSON
     manager.generate_html("index.html") # Generates the HTML
